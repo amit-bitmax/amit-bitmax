@@ -20,19 +20,26 @@ export function AboutSection() {
               <p>
                 My work spans modern frontend engineering with{" "}
                 <span className="text-slate-200">
-                  React.js, Next.js, and TypeScript
+                  React.js, Next.js, TypeScript, TanStack Query, Zustand, RTK
+                  Query, and Zod
                 </span>
                 , modular backend services powered by{" "}
                 <span className="text-slate-200">
                   Node.js, NestJS, and Express.js
                 </span>
                 , and real-time event pipelines built on{" "}
-                <span className="text-slate-200">Socket.io</span>.
+                <span className="text-slate-200">Socket.io and Webhooks</span>.
               </p>
               <p>
-                Whether optimizing MongoDB and MySQL queries or configuring AWS
-                and Nginx for production delivery, I prioritize clean architecture,
-                predictable APIs, and measurable user-facing performance.
+                On the data and infrastructure side, I model and optimize{" "}
+                <span className="text-slate-200">
+                  PostgreSQL, Neon, MongoDB, and MySQL
+                </span>{" "}
+                databases and have deployed{" "}
+                <span className="text-slate-200">
+                  15+ production projects on VPS
+                </span>{" "}
+                with Nginx, AWS, and automated GitHub Actions CI/CD.
               </p>
             </div>
           </MotionWrapper>

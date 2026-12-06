@@ -1,13 +1,13 @@
 <div align="center">
 
-<!-- Header Typing Animation -->
+<!-- Hero Header -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Amit!+%F0%9F%91%8B;Full+Stack+Developer+%7C+2.5%2B+Years+Experience;Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+NestJS;Building+Scalable+%26+Production-Ready+Web+Apps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Amit+Kumar;Full+Stack+Developer+%7C+3%2B+Years+Experience;15%2B+Production+Projects+Deployed+on+VPS;Next.js+%E2%80%A2+NestJS+%E2%80%A2+PostgreSQL+%E2%80%A2+Neon+%E2%80%A2+AWS+%E2%80%A2+CI%2FCD" alt="Amit Kumar - Full Stack Developer" />
 </a>
 
-### Full Stack Developer · 2.5+ Years Experience · React · Next.js · TypeScript · Node.js · NestJS · AWS · VPS · Mongoose · PostgreSql · MySQL 
+### Full Stack Developer · 2.5+ Years Experience · 15+ Production Projects Deployed on VPS
 
-**Engineering resilient end-to-end web platforms with clean frontend architecture, scalable APIs, real-time systems, and production cloud infrastructure.**
+**Engineering resilient end-to-end web platforms with clean frontend architecture, type-safe validation, scalable APIs, real-time webhooks & WebSockets, and automated VPS/cloud infrastructure.**
 
 <p>
   <a href="#featured-projects">
@@ -15,36 +15,35 @@
   </a>
   <img src="https://img.shields.io/badge/Experience-3%2B%20Years-0EA5E9?style=for-the-badge&logo=briefcase&logoColor=white" alt="2.5 Years Experience" />
   <img src="https://img.shields.io/badge/Focus-Full%20Stack%20%26%20System%20Design-6366F1?style=for-the-badge&logo=layers&logoColor=white" alt="Full Stack & System Design" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-10B981?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to Opportunities" />
+  <img src="https://img.shields.io/badge/VPS%20Deployments-15%2B%20Projects%20Live-6366F1?style=for-the-badge&logo=linux&logoColor=white" alt="15+ Production Projects Deployed on VPS" />
 </p>
 
 <p>
-<a href="mailto:amitkumar84946@gmail.com">
-    <img src="https://img.shields.io/badge/Email-amitkumar84946%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
   <a href="https://github.com/amit-bitmax">
     <img src="https://img.shields.io/badge/GitHub-amit--bitmax-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/amit-bitmax">
-    <img src="https://img.shields.io/badge/GitHub-amit--bitmax-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <a href="mailto:amitkumar84946@gmail.com">
     <img src="https://img.shields.io/badge/Email-amitkumar84946%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
   </a>
   <a href="https://YOUR-PORTFOLIO-URL.com">
-    <img src="https://img.shields.io/badge/Portfolio-Live%20Site-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
     <img src="https://img.shields.io/badge/Portfolio-Live%20Website-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
   </a>
+</p>
+
+<p>
+  <a href="#featured-projects">View Featured Projects</a> &nbsp;·&nbsp;
+  <a href="#technical-expertise">Explore Tech Stack</a> &nbsp;·&nbsp;
+  <a href="#lets-connect--build-together">Get in Touch</a>
 </p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I am a **Full Stack Developer with 2.5+ years of hands-on experience** building, scaling, and maintaining production  
 high-performance web applications from concept to production. web applications across the full software development lifecycle.
@@ -59,36 +58,43 @@ high-performance web applications from concept to production. web applications a
 - **Scalable Backend Architecture & REST APIs:** Designing modular services, authentication flows, and structured API contracts with **Node.js**, **NestJS**, **Express.js**, and **PHP**.
 - **Real-Time & Data-Driven Systems:** Implementing low-latency event streams with **Socket.io** alongside schema design and query optimization in **MongoDB** and **MySQL**.
 - **Cloud Deployment & Production Reliability:** Shipping and operating applications on **VPS** and **AWS** and **Firebase**, fronted by **Nginx** reverse proxies with attention to performance, caching, and security.
-
+- **End-to-End Application Development:** Translating product requirements into maintainable frontend interfaces, resilient backend services, and live production deployments.
+- **Modern Frontend & State Architecture:** Crafting type-safe, high-performance UIs with **React.js**, **Next.js**, **TypeScript**, **TanStack Query**, **Zustand**, **Redux Toolkit Query**, **Zod**, and **Tailwind CSS**.
+- **Scalable Backend, APIs & Webhooks:** Designing modular services, schema-validated endpoints, and event-driven **Webhook** integrations using **Node.js**, **NestJS**, **Express.js**, and **PHP**.
+- **Relational & NoSQL Data Engineering:** Modeling schemas, indexing, and tuning queries across **PostgreSQL**, **Neon (Serverless Postgres)**, **MongoDB**, and **MySQL**.
+- **Real-Time Systems:** Implementing low-latency bidirectional workflows with **Socket.io** and webhook-driven synchronization.
+- **VPS, Cloud & CI/CD Operations:** Deploying and managing **15+ live projects on VPS** with **Nginx** reverse proxies, **AWS**, **Firebase**, and automated **GitHub Actions** CI/CD pipelines.
 ---
 
-## 💼 Experience & Core Engineering Strengths (2.5+ Years)
 ## Technical Expertise
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>Frontend Engineering</h4>
+      <h4>Frontend Engineering &amp; State</h4>
       <p>
         <img src="https://img.shields.io/badge/React.js-0F172A?style=flat-square&logo=react&logoColor=61DAFB" alt="React.js" />
         <img src="https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=next.js&logoColor=FFFFFF" alt="Next.js" />
         <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
         <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Redux-0F172A?style=flat-square&logo=redux&logoColor=764ABC" alt="Redux" />
-        <img src="https://img.shields.io/badge/React%20Query-0F172A?style=flat-square&logo=reactquery&logoColor=FF4154" alt="React Query" />
+        <img src="https://img.shields.io/badge/TanStack%20Query-0F172A?style=flat-square&logo=reactquery&logoColor=FF4154" alt="TanStack Query" />
+        <img src="https://img.shields.io/badge/Zustand-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="Zustand" />
+        <img src="https://img.shields.io/badge/Redux%20Toolkit%20Query-0F172A?style=flat-square&logo=redux&logoColor=764ABC" alt="Redux Toolkit Query" />
+        <img src="https://img.shields.io/badge/Zod-0F172A?style=flat-square&logo=zod&logoColor=3E67B1" alt="Zod" />
         <img src="https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
         <img src="https://img.shields.io/badge/MUI-0F172A?style=flat-square&logo=mui&logoColor=007FFF" alt="MUI" />
         <img src="https://img.shields.io/badge/Bootstrap-0F172A?style=flat-square&logo=bootstrap&logoColor=7952B3" alt="Bootstrap" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>Backend Engineering</h4>
+      <h4>Backend Engineering &amp; APIs</h4>
       <p>
         <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
         <img src="https://img.shields.io/badge/NestJS-0F172A?style=flat-square&logo=nestjs&logoColor=E0234E" alt="NestJS" />
         <img src="https://img.shields.io/badge/Express.js-0F172A?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express.js" />
         <img src="https://img.shields.io/badge/PHP-0F172A?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" />
         <img src="https://img.shields.io/badge/REST%20APIs-0F172A?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="REST APIs" />
+        <img src="https://img.shields.io/badge/Webhooks-0F172A?style=flat-square&logo=webhook&logoColor=38BDF8" alt="Webhooks" />
       </p>
     </td>
   </tr>
@@ -96,22 +102,26 @@ high-performance web applications from concept to production. web applications a
     <td width="50%" valign="top">
       <h4>Databases &amp; Data Management</h4>
       <p>
+        <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Neon%20Postgres-0F172A?style=flat-square&logo=postgresql&logoColor=00E599" alt="Neon" />
         <img src="https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
         <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>Real-Time Applications</h4>
+      <h4>Real-Time &amp; Event-Driven</h4>
       <p>
         <img src="https://img.shields.io/badge/Socket.io-0F172A?style=flat-square&logo=socketdotio&logoColor=FFFFFF" alt="Socket.io" />
-        <img src="https://img.shields.io/badge/Event--Driven%20Updates-0F172A?style=flat-square&logo=lightning&logoColor=38BDF8" alt="Event-Driven Updates" />
+        <img src="https://img.shields.io/badge/Webhooks-0F172A?style=flat-square&logo=lightning&logoColor=38BDF8" alt="Webhooks" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>Cloud &amp; DevOps</h4>
+      <h4>Cloud, VPS &amp; DevOps</h4>
       <p>
+        <img src="https://img.shields.io/badge/VPS%20(15%2B%20Live)-0F172A?style=flat-square&logo=linux&logoColor=38BDF8" alt="VPS" />
+        <img src="https://img.shields.io/badge/GitHub%20Actions-0F172A?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
         <img src="https://img.shields.io/badge/AWS-0F172A?style=flat-square&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
         <img src="https://img.shields.io/badge/Firebase-0F172A?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" />
         <img src="https://img.shields.io/badge/Nginx-0F172A?style=flat-square&logo=nginx&logoColor=009639" alt="Nginx" />
@@ -141,7 +151,7 @@ high-performance web applications from concept to production. web applications a
         <li>Data visualization, dynamic forms & responsive UI with <b>MUI, Bootstrap & Chart.js</b></li>
       </ul>
       <h4>Frontend Architecture</h4>
-      <p>Component-driven design systems, SSR/CSR rendering strategies in Next.js, predictable Redux state, and efficient server caching with React Query.</p>
+      <p>Component-driven design systems in React &amp; Next.js, lightweight client state with Zustand, RTK Query / TanStack Query server caching, and runtime schema safety with Zod.</p>
     </td>
     <td width="33%" valign="top">
       <h3>⚙️ Backend & Databases</h3>
@@ -150,8 +160,8 @@ high-performance web applications from concept to production. web applications a
         <li>Real-time bidirectional workflows powered by <b>Socket.io</b></li>
         <li>Schema design, indexing & query optimization in <b>MongoDB & MySQL</b></li>
       </ul>
-      <h4>Backend &amp; API Development</h4>
-      <p>Modular NestJS and Express.js services, clean REST API contracts, input validation, role-based access control, and structured error handling.</p>
+      <h4>Backend, APIs &amp; Webhooks</h4>
+      <p>Modular NestJS and Express.js services, clean REST API contracts, Zod/DTO validation, secure webhook signature verification, and role-based access control.</p>
     </td>
     <td width="33%" valign="top">
       <h3>☁️ Cloud, DevOps & Quality</h3>
@@ -161,36 +171,30 @@ high-performance web applications from concept to production. web applications a
         <li>Clean Git workflows, reusable components & performance tuning</li>
       </ul>
       <h4>Database Design</h4>
-      <p>Normalized relational schemas in MySQL, flexible document modeling in MongoDB, indexing strategies, and aggregation/query optimization.</p>
+      <p>Normalized relational schemas in PostgreSQL, Neon serverless Postgres, and MySQL alongside flexible MongoDB document models, indexing, and query tuning.</p>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
       <h4>Real-Time Systems</h4>
-      <p>Low-latency bidirectional communication with Socket.io, room-based event broadcasting, presence synchronization, and live notifications.</p>
+      <p>Low-latency bidirectional communication with Socket.io, room-based event broadcasting, presence synchronization, and webhook-triggered workflows.</p>
     </td>
     <td width="33%" valign="top">
-      <h4>Cloud Infrastructure</h4>
-      <p>Production deployments on AWS and Firebase, Nginx reverse proxy configuration, SSL termination, and environment-aware build pipelines.</p>
+      <h4>VPS &amp; Cloud Infrastructure</h4>
+      <p>15+ production projects deployed on Linux VPS behind Nginx reverse proxies with SSL, alongside AWS, Firebase, and automated GitHub Actions CI/CD pipelines.</p>
     </td>
     <td width="33%" valign="top">
       <h4>Performance Optimization</h4>
-      <p>Code splitting, bundle minimization, Core Web Vitals tuning, API payload reduction, and database query profiling for fast user experiences.</p>
+      <p>Code splitting, bundle minimization, Core Web Vitals tuning, query caching with TanStack Query &amp; RTK Query, and database query profiling.</p>
     </td>
   </tr>
 </table>
 
-> **Experience Snapshot:** `Full Stack Developer` · **2.5+ Years** *(Update with your Company Name & Duration, e.g., 2023 – Present)*
-> - Architected and shipped full-stack web platforms using Next.js, TypeScript, NestJS/Node.js, and MongoDB/MySQL.
-> - Improved frontend load performance, API response times, and deployment reliability across AWS & Nginx environments.
-
 ---
 
-## 🚀 Featured Live Projects
 ## Featured Projects
 
-> *Replace the links and titles below with your actual live deployed projects to showcase your 2.5+ years of production work:*
-> **Note:** Below are structured project slots ready for your live project titles, screenshots, and links. Replace the placeholders with your verified production work.
+> **Note:** Replace the placeholder titles, descriptions, and links below with your live VPS-deployed project URLs and repositories.
 
 | Project | Overview & Impact | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -200,7 +204,6 @@ high-performance web applications from concept to production. web applications a
 
 ---
 
-## 🛠️ Tech Stack
 ## Experience & Professional Highlights
 
 ### Languages & Core
@@ -212,11 +215,11 @@ high-performance web applications from concept to production. web applications a
 ![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-- **Full Stack Developer — 2.5+ Years Experience** *(Add your organization name and tenure here)*
-  - **Production Application Development:** Designed, built, and deployed responsive web applications using React.js, Next.js, TypeScript, Node.js, and NestJS.
-  - **Technical Problem-Solving:** Diagnosed full-stack bottlenecks across frontend rendering, REST API serialization, and MongoDB/MySQL query plans.
-  - **System Design & Maintainability:** Applied modular service boundaries, reusable UI primitives, and clean Git workflows to support long-term product velocity.
-  - **Continuous Learning:** Continuously deepening expertise in distributed system design, cloud-native AWS architectures, and modern frontend performance patterns.
+- **Full Stack Developer — 3+ Years Experience** * BITMAX TECHNOLOGY PRIVATE LIMITED*
+  - **15+ Production Projects Deployed on VPS:** Configured, secured, and operated 15+ live full-stack applications on VPS environments with Nginx reverse proxies, SSL termination, and automated GitHub Actions CI/CD workflows.
+  - **Full-Stack Product Delivery:** Built responsive, type-safe applications with React.js, Next.js, TypeScript, TanStack Query, Zustand, Redux Toolkit Query, Zod, Node.js, and NestJS.
+  - **Databases & Event Integrations:** Designed and optimized relational and document data layers in PostgreSQL, Neon, MongoDB, and MySQL, alongside real-time Socket.io and Webhook integrations.
+  - **Continuous Learning:** Deepening expertise in distributed system design, cloud-native AWS architectures, and modern frontend performance patterns.
 
 ### Frontend Engineering
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -257,20 +260,16 @@ high-performance web applications from concept to production. web applications a
   </a>
 </div>
 
----
 <br />
 
 ## 📈 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amit-bitmax&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amit-bitmax&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" height="175" />
   <a href="https://github.com/amit-bitmax">
     <img src="https://streak-stats.demolab.com?user=amit-bitmax&hide_border=true&background=0B1120&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="GitHub Streak for amit-bitmax" />
   </a>
 </div>
 
-<br/>
 <br />
 
 <div align="center">
@@ -280,7 +279,6 @@ high-performance web applications from concept to production. web applications a
   </a>
 </div>
 
-<br/>
 <br />
 
 <details>
@@ -298,7 +296,6 @@ high-performance web applications from concept to production. web applications a
 
 ---
 
-## 🤝 Let's Connect & Build Together
 ## Let's Connect & Build Together
 
 <div align="center">
@@ -307,7 +304,6 @@ Open to **Full Stack Engineer roles**, **challenging product builds**, and **ope
 Feel free to reach out at **[amitkumar84946@gmail.com](mailto:amitkumar84946@gmail.com)**!
 **Availability:** Open to Full Stack Engineering roles, technical collaborations, and impactful product builds.
 
-<br/>
 <br />
 
 <img src="https://visitcount.itsvg.in/api?id=amit-bitmax&icon=0&color=0" alt="Profile Views" />

@@ -72,6 +72,9 @@ export function HeroSection() {
               <span className="rounded-full border border-slate-700/80 bg-slate-900/70 px-3.5 py-1.5 font-mono text-xs text-slate-300">
                 {PROFILE.role} | {PROFILE.experience}
               </span>
+              <span className="rounded-full border border-sky-500/25 bg-sky-500/10 px-3.5 py-1.5 font-mono text-xs text-sky-300">
+                {PROFILE.deploymentsBadge}
+              </span>
             </div>
 
             <h1 className="text-4xl font-bold tracking-tight text-slate-50 sm:text-5xl lg:text-6xl">
@@ -166,7 +169,7 @@ export function HeroSection() {
                       Frontend Systems
                     </p>
                     <p className="mt-0.5 font-mono text-xs text-slate-400">
-                      React.js · Next.js · TypeScript · Tailwind · Redux · React Query
+                      React · Next.js · TypeScript · TanStack Query · Zustand · RTK Query · Zod
                     </p>
                   </div>
                 </div>
@@ -180,7 +183,7 @@ export function HeroSection() {
                       Backend, Real-Time &amp; Data
                     </p>
                     <p className="mt-0.5 font-mono text-xs text-slate-400">
-                      Node.js · NestJS · Express · PHP · Socket.io · MongoDB · MySQL
+                      Node.js · NestJS · PostgreSQL · Neon · MongoDB · Socket.io · Webhooks
                     </p>
                   </div>
                 </div>
@@ -191,10 +194,10 @@ export function HeroSection() {
                   </div>
                   <div>
                     <p className="text-sm font-medium text-slate-100">
-                      Cloud &amp; Production Focus
+                      VPS, Cloud &amp; CI/CD (15+ Live)
                     </p>
                     <p className="mt-0.5 font-mono text-xs text-slate-400">
-                      AWS · Firebase · Nginx · REST APIs · System Design
+                      Linux VPS · Nginx · GitHub Actions · AWS · Firebase
                     </p>
                   </div>
                 </div>
