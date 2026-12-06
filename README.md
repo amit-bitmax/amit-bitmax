@@ -2,7 +2,7 @@
 
 <!-- Header Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Amit!+%F0%9F%91%8B;Full+Stack+Developer+%7C+3%2B+Years+Experience;Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+NestJS;Building+Scalable+%26+Production-Ready+Web+Apps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Amit!+%F0%9F%91%8B;Full+Stack+Developer+%7C+2.5%2B+Years+Experience;Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+NestJS;Building+Scalable+%26+Production-Ready+Web+Apps" alt="Typing SVG" />
 </a>
 
 ### Full Stack Developer · 2.5+ Years Experience · React · Next.js · TypeScript · Node.js · NestJS · AWS · VPS · Mongoose · PostgreSql · MySQL 
