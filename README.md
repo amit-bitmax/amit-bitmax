@@ -2,7 +2,7 @@
 
 <!-- Hero Header -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Amit+Kumar;Full+Stack+Developer+%7C+3%2B+Years+Experience;15%2B+Production+Projects+Deployed+on+VPS;Next.js+%E2%80%A2+NestJS+%E2%80%A2+PostgreSQL+%E2%80%A2+Neon+%E2%80%A2+AWS+%E2%80%A2+CI%2FCD" alt="Amit Kumar - Full Stack Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Amit+Kumar;Full+Stack+Developer+%7C+2.5%2B+Years+Experience;15%2B+Production+Projects+Deployed+on+VPS;Next.js+%E2%80%A2+NestJS+%E2%80%A2+PostgreSQL+%E2%80%A2+Neon+%E2%80%A2+AWS+%E2%80%A2+CI%2FCD" alt="Amit Kumar - Full Stack Developer" />
 </a>
 
 ### Full Stack Developer · 2.5+ Years Experience · 15+ Production Projects Deployed on VPS
@@ -53,11 +53,6 @@ high-performance web applications from concept to production. web applications a
 - ☁️ **Production & Cloud Ready:** Comfortable configuring **AWS**, **Firebase**, and **Nginx** reverse proxies for secure, fast, and maintainable deployments.
 - 🧩 **Engineering Mindset:** Focused on clean TypeScript codebases, modular architecture, API performance optimization, and intuitive user experiences.
 - 📫 **Reach Me:** [amitkumar84946@gmail.com](mailto:amitkumar84946@gmail.com)
-- **End-to-End Application Development:** Translating product requirements into maintainable frontend interfaces and dependable backend services.
-- **Modern Frontend Engineering:** Crafting responsive, type-safe, accessible user experiences using **React.js**, **Next.js**, **TypeScript**, **Redux**, **React Query**, and **Tailwind CSS**.
-- **Scalable Backend Architecture & REST APIs:** Designing modular services, authentication flows, and structured API contracts with **Node.js**, **NestJS**, **Express.js**, and **PHP**.
-- **Real-Time & Data-Driven Systems:** Implementing low-latency event streams with **Socket.io** alongside schema design and query optimization in **MongoDB** and **MySQL**.
-- **Cloud Deployment & Production Reliability:** Shipping and operating applications on **VPS** and **AWS** and **Firebase**, fronted by **Nginx** reverse proxies with attention to performance, caching, and security.
 - **End-to-End Application Development:** Translating product requirements into maintainable frontend interfaces, resilient backend services, and live production deployments.
 - **Modern Frontend & State Architecture:** Crafting type-safe, high-performance UIs with **React.js**, **Next.js**, **TypeScript**, **TanStack Query**, **Zustand**, **Redux Toolkit Query**, **Zod**, and **Tailwind CSS**.
 - **Scalable Backend, APIs & Webhooks:** Designing modular services, schema-validated endpoints, and event-driven **Webhook** integrations using **Node.js**, **NestJS**, **Express.js**, and **PHP**.
@@ -215,7 +210,7 @@ high-performance web applications from concept to production. web applications a
 ![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-- **Full Stack Developer — 3+ Years Experience** * BITMAX TECHNOLOGY PRIVATE LIMITED*
+- **Full Stack Developer — 1.5+ Years Experience** * BITMAX TECHNOLOGY PRIVATE LIMITED*
   - **15+ Production Projects Deployed on VPS:** Configured, secured, and operated 15+ live full-stack applications on VPS environments with Nginx reverse proxies, SSL termination, and automated GitHub Actions CI/CD workflows.
   - **Full-Stack Product Delivery:** Built responsive, type-safe applications with React.js, Next.js, TypeScript, TanStack Query, Zustand, Redux Toolkit Query, Zod, Node.js, and NestJS.
   - **Databases & Event Integrations:** Designed and optimized relational and document data layers in PostgreSQL, Neon, MongoDB, and MySQL, alongside real-time Socket.io and Webhook integrations.
