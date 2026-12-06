@@ -197,56 +197,6 @@ high-performance web applications from concept to production. web applications a
 | **1. [Live Project Name #1]** | Full-stack SaaS / Dashboard with role-based auth, real-time updates, and analytics. | `Next.js` `TypeScript` `NestJS` `MongoDB` `AWS` | [🌐 Live Demo](https://your-live-link-1.com) · [💻 Repo](https://github.com/amit-bitmax) |
 | **2. [Live Project Name #2]** | Real-time collaboration / booking / e-commerce platform with optimized API & UI. | `React` `Redux` `Node.js` `Socket.io` `MySQL` | [🌐 Live Demo](https://your-live-link-2.com) · [💻 Repo](https://github.com/amit-bitmax) |
 | **3. [Live Project Name #3]** | Scalable REST backend & interactive admin portal served behind Nginx. | `React Query` `MUI` `NestJS` `Firebase` `Nginx` | [🌐 Live Demo](https://your-live-link-3.com) · [💻 Repo](https://github.com/amit-bitmax) |
-<table>
-  <tr>
-    <td width="42%" valign="middle" align="center">
-      <img src="./assets/project-1.svg" alt="Project 1 Preview" width="100%" />
-    </td>
-    <td width="58%" valign="top">
-      <h3>01. [Project Title — Full-Stack SaaS Platform]</h3>
-      <p><b>Short Description:</b> Multi-module web application with role-based workspaces, analytics views, and responsive dark-mode UI.</p>
-      <p><b>Problem Solved:</b> Consolidated fragmented operational workflows into a single type-safe platform with predictable server state and automated API validation.</p>
-      <p><b>Key Features:</b> Role-based access control · Server-side pagination &amp; filtering · Interactive charts &amp; audit logs</p>
-      <p><b>Tech Stack:</b> <code>Next.js</code> <code>TypeScript</code> <code>NestJS</code> <code>MongoDB</code> <code>Tailwind CSS</code> <code>AWS</code></p>
-      <p>
-        <a href="https://YOUR-LIVE-DEMO-1.com"><img src="https://img.shields.io/badge/Live%20Demo-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-        <a href="https://github.com/amit-bitmax"><img src="https://img.shields.io/badge/GitHub%20Repo-1E293B?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" /></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="42%" valign="middle" align="center">
-      <img src="./assets/project-2.svg" alt="Project 2 Preview" width="100%" />
-    </td>
-    <td width="58%" valign="top">
-      <h3>02. [Project Title — Real-Time Collaboration App]</h3>
-      <p><b>Short Description:</b> Real-time collaborative workspace supporting instant state synchronization, live activity feeds, and notifications.</p>
-      <p><b>Problem Solved:</b> Eliminated manual page refreshes and race conditions during concurrent updates through room-scoped WebSocket events.</p>
-      <p><b>Key Features:</b> Socket.io live rooms · Optimistic UI updates · Persistent relational history in MySQL</p>
-      <p><b>Tech Stack:</b> <code>React.js</code> <code>Redux</code> <code>Node.js</code> <code>Express.js</code> <code>Socket.io</code> <code>MySQL</code></p>
-      <p>
-        <a href="https://YOUR-LIVE-DEMO-2.com"><img src="https://img.shields.io/badge/Live%20Demo-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-        <a href="https://github.com/amit-bitmax"><img src="https://img.shields.io/badge/GitHub%20Repo-1E293B?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" /></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="42%" valign="middle" align="center">
-      <img src="./assets/project-3.svg" alt="Project 3 Preview" width="100%" />
-    </td>
-    <td width="58%" valign="top">
-      <h3>03. [Project Title — Scalable API &amp; Admin Portal]</h3>
-      <p><b>Short Description:</b> High-throughput REST backend and management dashboard served behind an Nginx reverse proxy.</p>
-      <p><b>Problem Solved:</b> Reduced API latency and simplified client data caching by standardizing endpoints, indexing collections, and integrating React Query.</p>
-      <p><b>Key Features:</b> Modular NestJS architecture · React Query cache invalidation · Nginx SSL &amp; routing</p>
-      <p><b>Tech Stack:</b> <code>React.js</code> <code>React Query</code> <code>MUI</code> <code>NestJS</code> <code>Firebase</code> <code>Nginx</code></p>
-      <p>
-        <a href="https://YOUR-LIVE-DEMO-3.com"><img src="https://img.shields.io/badge/Live%20Demo-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-        <a href="https://github.com/amit-bitmax"><img src="https://img.shields.io/badge/GitHub%20Repo-1E293B?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
 
 ---
 
